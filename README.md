@@ -32,3 +32,4 @@ Console Java application in the `hospital` package demonstrating OOP principles:
 | Display department / appointment | Choices `3` and `4` | Correct linked objects and owned details | Departments with doctors and appointments with details displayed |
 | Unknown ID or invalid menu input | Nonexistent ID (e.g. `999`) or letter `a` in menu | Error message; menu continues | Error message shown; menu continued running |
 | Select Exit | Choice `0` | Application terminates normally | Application terminated normally# HospitalManagementSystem
+# HospitalManagementSystem
